@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-03",
+ "updated": "2026-11-27",
  "figures": [
+  {
+   "id": "tn16303",
+   "series": "ウルトラマンシリーズ",
+   "tn": "16303",
+   "url": "https://tamashiiweb.com/item/16303/",
+   "name": "ウルトラマンビクトリーナイト【2次：2027年7月発送分】 魂ウェブ商店販売商品 2026年11月27日 予約開始 2027年7月 発送予定",
+   "price": "",
+   "release": "2027-07"
+  },
   {
    "id": "tn16251",
    "series": "One Piece",
@@ -56,6 +65,15 @@
    "release": "2027-04"
   },
   {
+   "id": "tn16249",
+   "series": "僕のヒーローアカデミア",
+   "tn": "16249",
+   "url": "https://tamashiiweb.com/item/16249/",
+   "name": "緑谷出久 -変速- 魂ストア限定商品 2027年3月 発売予定",
+   "price": "",
+   "release": "2027-03"
+  },
+  {
    "id": "tn16205",
    "series": "Kamen Rider",
    "tn": "16205",
@@ -81,6 +99,168 @@
    "name": "(SHINKOCCHOU SEIHOU) SHADOWMOON SHADOW FLASH EDITION",
    "price": "",
    "release": "2027-01"
+  },
+  {
+   "id": "tn16246",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16246",
+   "url": "https://tamashiiweb.com/item/16246/",
+   "name": "竈門炭治郎 -Store Limited Edition- 魂ストア限定商品 2026年12月18日 発売",
+   "price": "",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16237",
+   "series": "ドラゴンボールシリーズ",
+   "tn": "16237",
+   "url": "https://tamashiiweb.com/item/16237/",
+   "name": "神龍 一般店頭販売商品",
+   "price": "¥12,100",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16148",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16148",
+   "url": "https://tamashiiweb.com/item/16148/",
+   "name": "甘露寺蜜璃 一般店頭販売商品 2026年12月1日 予約開始 2027年6月 発売予定",
+   "price": "",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16239",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16239",
+   "url": "https://tamashiiweb.com/item/16239/",
+   "name": "早川アキ 一般店頭販売商品",
+   "price": "¥9,900",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16243",
+   "series": "NARUTO-ナルト-シリーズ",
+   "tn": "16243",
+   "url": "https://tamashiiweb.com/item/16243/",
+   "name": "一楽ラーメンセット 一般店頭販売商品",
+   "price": "¥6,600",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16080",
+   "series": "ドラゴンボールシリーズ",
+   "tn": "16080",
+   "url": "https://tamashiiweb.com/item/16080/",
+   "name": "ヤムチャ〈Z戦士〉（初回限定〈Z戦士〉集結台座C付属版） 一般店頭販売商品 2026年12月1日 予約開始 2027年6月 発売予定",
+   "price": "",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16240",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16240",
+   "url": "https://tamashiiweb.com/item/16240/",
+   "name": "マキマ 一般店頭販売商品",
+   "price": "¥8,800",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16236",
+   "series": "ドラゴンボールシリーズ",
+   "tn": "16236",
+   "url": "https://tamashiiweb.com/item/16236/",
+   "name": "ブルマのバイク-ホイポイカプセル No.9- 一般店頭販売商品",
+   "price": "¥8,800",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16235",
+   "series": "ドラゴンボールシリーズ",
+   "tn": "16235",
+   "url": "https://tamashiiweb.com/item/16235/",
+   "name": "ブルマ-大冒険の始まり- 一般店頭販売商品",
+   "price": "¥6,600",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16221",
+   "series": "ドラゴンボールシリーズ",
+   "tn": "16221",
+   "url": "https://tamashiiweb.com/item/16221/",
+   "name": "ピッコロ〈Z戦士〉 一般店頭販売商品 2026年12月1日 予約開始 2027年7月 発売予定",
+   "price": "",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16242",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16242",
+   "url": "https://tamashiiweb.com/item/16242/",
+   "name": "パワー 一般店頭販売商品",
+   "price": "¥8,800",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16225",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16225",
+   "url": "https://tamashiiweb.com/item/16225/",
+   "name": "ネフェルピトー 一般店頭販売商品 2026年12月1日 予約開始 2027年5月 発売予定",
+   "price": "",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16241",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16241",
+   "url": "https://tamashiiweb.com/item/16241/",
+   "name": "チェンソーマン -劇場版『チェンソーマン レゼ篇』- 一般店頭販売商品",
+   "price": "¥7,700",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16234",
+   "series": "ドラゴンボールシリーズ",
+   "tn": "16234",
+   "url": "https://tamashiiweb.com/item/16234/",
+   "name": "スーパーサイヤ人トランクス-未来から来た少年- 一般店頭販売商品",
+   "price": "¥8,250",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16226",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16226",
+   "url": "https://tamashiiweb.com/item/16226/",
+   "name": "ゴン -キメラアント編- 一般店頭販売商品 2026年12月1日 予約開始 2027年7月 発売予定",
+   "price": "",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16222",
+   "series": "ドラゴンボールシリーズ",
+   "tn": "16222",
+   "url": "https://tamashiiweb.com/item/16222/",
+   "name": "クリリン〈Z戦士〉 一般店頭販売商品 2026年12月1日 予約開始 2027年8月 発売予定",
+   "price": "",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16244",
+   "series": "NARUTO-ナルト-シリーズ",
+   "tn": "16244",
+   "url": "https://tamashiiweb.com/item/16244/",
+   "name": "うちはサスケ -闇を焼き切る孤高の忍- 一般店頭販売商品",
+   "price": "¥8,800",
+   "release": "2026-12"
+  },
+  {
+   "id": "tn16304",
+   "series": "Other",
+   "tn": "16304",
+   "url": "https://tamashiiweb.com/item/16304/",
+   "name": "【抽選販売】つば九郎【2次：2026年12月発送分】 その他限定商品 2026年11月27日 予約開始 2026年12月 発送予定",
+   "price": "",
+   "release": "2026-12"
   },
   {
    "id": "ultraman-theo",
@@ -225,6 +405,15 @@
    "release": "2026-11"
   },
   {
+   "id": "tn16281",
+   "series": "仮面ライダーシリーズ",
+   "tn": "16281",
+   "url": "https://tamashiiweb.com/item/16281/",
+   "name": "仮面ライダーヴラム アラモードモード 魂ウェブ商店販売商品 2026年11月27日 予約開始 2027年6月 発送予定",
+   "price": "",
+   "release": "2026-11"
+  },
+  {
    "id": "tn16142",
    "series": "STAR WARS",
    "tn": "16142",
@@ -252,6 +441,15 @@
    "release": "2026-11"
   },
   {
+   "id": "tn16263",
+   "series": "仮面ライダーシリーズ",
+   "tn": "16263",
+   "url": "https://tamashiiweb.com/item/16263/",
+   "name": "ビートチェイサー2000 仮面ライダー55th Anniversary Ver. 魂ウェブ商店販売商品 2026年11月16日 予約開始 2027年8月 発送予定",
+   "price": "",
+   "release": "2026-11"
+  },
+  {
    "id": "tn16145",
    "series": "ワンピース",
    "tn": "16145",
@@ -261,12 +459,30 @@
    "release": "2026-11"
   },
   {
+   "id": "tn16274",
+   "series": "Other",
+   "tn": "16274",
+   "url": "https://tamashiiweb.com/item/16274/",
+   "name": "デス・ギャバン 魂ウェブ商店販売商品 2026年11月27日 予約開始 2027年5月 発送予定",
+   "price": "¥9,900",
+   "release": "2026-11"
+  },
+  {
    "id": "tn16141",
    "series": "STAR WARS",
    "tn": "16141",
    "url": "https://tamashiiweb.com/item/16141/",
    "name": "ダース・ベイダー（STAR WARS: A New Hope）-Movie Poster Color Ver.- 一般店頭販売商品",
    "price": "¥9,900",
+   "release": "2026-11"
+  },
+  {
+   "id": "tn16183",
+   "series": "ウルトラマンシリーズ",
+   "tn": "16183",
+   "url": "https://tamashiiweb.com/item/16183/",
+   "name": "キングジョー 60th Anniversary Edition 一般店頭販売商品 2026年11月12日 予約開始 2027年8月 発売予定",
+   "price": "",
    "release": "2026-11"
   },
   {
