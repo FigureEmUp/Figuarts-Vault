@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-25",
  "figures": [
   {
    "id": "tn16303",
@@ -90,6 +90,24 @@
    "name": "(SHINKOCCHOU SEIHOU) MASKED RIDER DARK KABUTO RIDER FORM 20th Anniversary Ver.",
    "price": "¥11,000",
    "release": "2027-02"
+  },
+  {
+   "id": "tn16295",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16295",
+   "url": "https://tamashiiweb.com/item/16295/",
+   "name": "ジョナサン・ジョースター 一般店頭販売商品 2027年1月7日 予約開始 2027年7月 発売予定",
+   "price": "¥11,000",
+   "release": "2027-01"
+  },
+  {
+   "id": "tn16296",
+   "series": "ジャンプキャラクターズ",
+   "tn": "16296",
+   "url": "https://tamashiiweb.com/item/16296/",
+   "name": "ジョセフ・ジョースター 一般店頭販売商品 2027年1月7日 予約開始 2027年8月 発売予定",
+   "price": "¥11,000",
+   "release": "2027-01"
   },
   {
    "id": "tn15898",
